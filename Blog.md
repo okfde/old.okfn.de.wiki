@@ -1,5 +1,3 @@
-# Blog
-
 ## Neuen Post anlegen
 
 Erstelle eine Text-Datei im Ordner 
@@ -31,9 +29,10 @@ image:
 tags: 
 - Sinnvoller Tag für den Inhalt 1
 - Sinnvoller Tag für den Inhalt 2
-title: "Hier steht der Titel des Posts (bitte nicht mehr als 80 Zeichen)"
+title: "Hier steht der Titel des Posts (bitte nicht mehr als 90 Zeichen)"
 layout: post
 type: post
+card: false
 ---
 ```
 
@@ -71,5 +70,24 @@ oder z.B.
 
 ### tags
 Einzelne Tags werden je in eine neue Zeile geschrieben, jeweils eingeleitet mit "- "
+
+z.B.
+`- Open Data`
+`- Hackaton`
+
+Eine Liste bereits genutzter Tags kannst du [hier](https://okfn.de/blog/tags) anschauen.
+
+### title
+Der Titel des Blogposts. Dieser wird auch von Social Media wie Twitter als Text zum Link angezeigt. Deshalb ist eine Länge von maximal 80-90 Zeichen günstig (damit Links und "via @okfnde" etc. mit in einen Tweet passen).
+
+### card
+Wenn ein Bild angegeben ist kann mit dem Wert "true" spezielle HTML-Meta-Felder aktiviert werden, die z.B. Twitter veranlasst eine [Übersicht](https://dev.twitter.com/cards/overview) anzuzeigen.
+Mit "false" oder wenn der Eintrag fehlt, werden keine Felder eingefügt.
+
+### layout: post
+Sagt Jekyll welches Layout verwendet wird. Muss immer angegeben werden und der Wert muss immer `post` sein.
+
+### type: post
+Sagt Jekyll dass diese Datei ein Blog-Posts ist. Muss immer angegeben werden und der Wert muss immer `post` sein.
 
 
