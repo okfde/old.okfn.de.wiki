@@ -24,8 +24,8 @@ author: Petra Musterfrau
 date: 2015-12-01 10:42:49
 image:
   src: /files/blog/2015/12/dateiname.png
-  title: Eine kurze Bildbeschreibung
-  license: Wird in einer Zeile unter dem Bild angezeigt, kann Markdown enthalten
+  title: Kurze Bildbeschreibung
+  license: Wird in einer Zeile unter dem Bild angezeigt
 tags: 
 - Sinnvoller Tag für den Inhalt 1
 - Sinnvoller Tag für den Inhalt 2
