@@ -10,7 +10,7 @@ mit dem Namensformat
 
 **[Jahr]-[zweistelliger Monat]-[zweistelligere Tag]-[Datei-Titel].markdown**
 
-Der Datei-Titel darf keine Umlaute, Emojis oder ähnliches enthalten, aus Kleinbuchstaben bestehen und anstelle von Leerzeichen das Minus "-" verwendet werden.
+Der Datei-Titel darf keine Umlaute, Emojis oder ähnliches enthalten, aus Kleinbuchstaben bestehen und anstelle von Leerzeichen muss das Minus "-" verwendet werden.
 
 Beispiel: **blog/2015/2015-12-01-mein-neuer-blogpost.markdown**
 
