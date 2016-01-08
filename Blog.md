@@ -105,16 +105,28 @@ Sagt Jekyll dass diese Datei ein Blog-Posts ist. Muss immer angegeben werden und
 
 Der Text kann in Markdown und/oder HTML verfasst werden.
 
-### Bilder
+### Bilder einbetten
 TODO: Dokumentieren
 
-### Tweets
+### Tweets einbetten
 TODO: Dokumentieren
 
-### Youtube
-TODO: Dokumentieren
+### Youtube einbetten
+{% youtube _videoid_ _höhe_ _breite_ %}
 
-### IFrames
+z.B. `{% youtube lD34A2nuWCs 560 315 %}`
+
+### Vimeo einbetten
+{% vimeo _videoid_ _höhe_ _breite_ %}
+
+z.B. `{% vimeo 55933806 600 337 %}`
+
+### Soundcloud einbetten
+{% soundcloud _trackid_ _höhe_ _breite_ %}
+
+z.B. `{% soundcloud lD34A2nuWCs 100% 166 %}`
+
+### IFrames einbetten
 TODO: Dokumentieren
 
 
