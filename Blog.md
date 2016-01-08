@@ -81,13 +81,30 @@ Eine Liste bereits genutzter Tags kannst du [hier](https://okfn.de/blog/tags) an
 Der Titel des Blogposts. Dieser wird auch von Social Media wie Twitter als Text zum Link angezeigt. Deshalb ist eine Länge von maximal 80-90 Zeichen günstig (damit Links und "via @okfnde" etc. mit in einen Tweet passen).
 
 ### card
-Wenn ein Bild angegeben ist kann mit dem Wert "true" spezielle HTML-Meta-Felder aktiviert werden, die z.B. Twitter veranlasst eine [Übersicht](https://dev.twitter.com/cards/overview) anzuzeigen.
-Mit "false" oder wenn der Eintrag fehlt, werden keine Felder eingefügt.
+Wenn ein Bild angegeben ist kann mit dem Wert `true` spezielle HTML-Meta-Felder aktiviert werden, die z.B. Twitter veranlasst eine [Übersicht](https://dev.twitter.com/cards/overview) anzuzeigen.
+Mit `false` oder wenn der Eintrag fehlt, werden keine Felder eingefügt.
 
 ### layout: post
 Sagt Jekyll welches Layout verwendet wird. Muss immer angegeben werden und der Wert muss immer `post` sein.
 
 ### type: post
 Sagt Jekyll dass diese Datei ein Blog-Posts ist. Muss immer angegeben werden und der Wert muss immer `post` sein.
+
+## Blogpost-Text
+
+Der Text kann in Markdown und/oder HTML verfasst werden.
+
+### Bilder
+TODO: Dokumentieren
+
+### Tweets
+TODO: Dokumentieren
+
+### Youtube
+TODO: Dokumentieren
+
+### IFrames
+TODO: Dokumentieren
+
 
 
