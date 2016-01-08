@@ -72,8 +72,10 @@ oder z.B.
 Einzelne Tags werden je in eine neue Zeile geschrieben, jeweils eingeleitet mit "- "
 
 z.B.
-`- Open Data`
-`- Hackaton`
+```
+- Open Data
+- Hackaton
+```
 
 Eine Liste bereits genutzter Tags kannst du [hier](https://okfn.de/blog/tags) anschauen.
 
