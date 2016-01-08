@@ -14,6 +14,14 @@ Beispiel: **blog/2015/2015-12-01-mein-neuer-blogpost.markdown**
 
 Am Anfang in der Datei muss ein Textblock mit den Metainformationen, dann folgt der Inhalt.
 
+## Blogpost-Bilder
+
+Bilder zum Blogpost sollen in den Pfad 
+**files/blog/[Jahr]/[zweistelliger Monat]/**
+gelegt und zu git hinzugefügt werden.
+Diese können dann in Metainformationen als ein Hauptbild oder im Text verwendet werden. (siehe unten)
+
+Keine zu großen Dateien (maximal 1 MB) hochladen, bitte bedenke dass die Blogposts auch über langsame Mobilverbindungen gelesen werden.
 
 ## Blogpost-Metainformationen
 
@@ -85,6 +93,7 @@ Der Titel des Blogposts. Dieser wird auch von Social Media wie Twitter als Text 
 ### card
 Wenn ein Bild angegeben ist kann mit dem Wert `true` spezielle HTML-Meta-Felder aktiviert werden, die z.B. Twitter veranlasst eine [Übersicht](https://dev.twitter.com/cards/overview) anzuzeigen.
 Mit `false` oder wenn der Eintrag fehlt, werden keine Felder eingefügt.
+Eine Vorschau kann nach Anmeldung mit dem @okfde Account [hier](https://cards-dev.twitter.com/validator) angezeigt werden.
 
 ### layout: post
 Sagt Jekyll welches Layout verwendet wird. Muss immer angegeben werden und der Wert muss immer `post` sein.
