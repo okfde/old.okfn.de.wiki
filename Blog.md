@@ -52,8 +52,14 @@ Wenn du deinen Namen exakt so (Vorname und Nachname) schreibst wie im [[Team]], 
 ### date
 Das Datum des Blogposts
 **[vierstelliges Jahr]**-**[zweistelliger Monat]**-**[zweistelliger Tag]** **[zweistellige Stunde]**:**[zweistellige Uhrzeit]**:**[zweistellige Sekunde]**
+Achtung: Liegt das Datum in der Zukunft wird der Post (noch) nicht veröffentlicht.
 
 z.B. `2015-12-01 13:37:00`
+
+### published
+Hiermit kann man den Post unveröffentlicht lassen. (So er veröffentlicht werden, diese Zeile löschen oder auf 'true' setzen.
+
+z.B. `published: false`
 
 ### image src
 Die (relative) Pfad des Bildes
