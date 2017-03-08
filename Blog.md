@@ -2,7 +2,7 @@
 
 Erstelle eine Text-Datei im Ordner 
 
-**blog/[Jahr]/** 
+**blog/_posts/[Jahr]/** 
 
 mit dem Namensformat
 
@@ -10,7 +10,7 @@ mit dem Namensformat
 
 Der Datei-Titel darf keine Umlaute, Emojis oder ähnliches enthalten, aus Kleinbuchstaben bestehen und anstelle von Leerzeichen muss das Minus "-" verwendet werden.
 
-Beispiel: **blog/2015/2015-12-01-mein-neuer-blogpost.markdown**
+Beispiel: **blog/_posts/2015/2015-12-01-mein-neuer-blogpost.markdown**
 
 Am Anfang in der Datei muss ein Textblock mit den Metainformationen, dann folgt der Inhalt.
 
