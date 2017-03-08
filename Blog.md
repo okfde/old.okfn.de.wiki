@@ -18,8 +18,7 @@ Am Anfang in der Datei muss ein Textblock mit den Metainformationen, dann folgt 
 
 Bilder zum Blogpost sollen in den Pfad 
 **files/blog/[Jahr]/[zweistelliger Monat]/**
-gelegt und zu git hinzugefügt werden.
-Diese können dann in Metainformationen als ein Hauptbild oder im Text verwendet werden. (siehe unten)
+gelegt und zu git hinzugefügt werden. Alternativ kann man sie im entsprechenden Pfad direkt über GitHub hochladen über "Upload files" (Knopf rechts oben). Die Bilder können dann in Metainformationen als ein Hauptbild oder im Text verwendet werden. (siehe unten)
 
 Keine zu großen Dateien (maximal 1 MB) hochladen, bitte bedenke dass die Blogposts auch über langsame Mobilverbindungen gelesen werden.
 
@@ -53,6 +52,7 @@ Wenn du deinen Namen exakt so (Vorname und Nachname) schreibst wie im [[Team]], 
 Das Datum des Blogposts
 **[vierstelliges Jahr]**-**[zweistelliger Monat]**-**[zweistelliger Tag]** **[zweistellige Stunde]**:**[zweistellige Uhrzeit]**:**[zweistellige Sekunde]**
 Achtung: Liegt das Datum in der Zukunft wird der Post (noch) nicht veröffentlicht.
+Jekyll verwendet GMT-0 aus einem uns unbekannten Grund, das bei Zeiteingabe beachten!
 
 z.B. `2015-12-01 13:37:00`
 
@@ -109,7 +109,7 @@ Sagt Jekyll dass diese Datei ein Blog-Posts ist. Muss immer angegeben werden und
 
 ## Blogpost-Text
 
-Der Text kann in Markdown und/oder HTML verfasst werden.
+Der Text kann in Markdown und/oder HTML verfasst werden. Besser ist Markdown, weil die Texte dann nicht mehr sauber gemacht werden müssen (z.b. für den RSS-Feed).
 
 ### Bilder einbetten
 TODO: Dokumentieren
@@ -135,5 +135,10 @@ z.B. `{% soundcloud lD34A2nuWCs 100% 166 %}`
 ### IFrames einbetten
 TODO: Dokumentieren
 
+## Post veröffentlichen
 
+Im entsprechenden Pfad zu git hinzufügen oder über "Upload Files" (Button rechts oben) im entsprechenden Pfad hochladen. 
 
+## Sonstiges
+
+Früher wurde das Blog auf GitHub selbst veröffentlicht. Wenn dann ein Fehler im Master war, ging die Seite nicht mehr. Heute funktioniert das von unserem Server aus. Wenn dem was nicht passt, liefert er weiterhin die alte Version aus. Es ist also kein Problem mehr, direkt etwas auf dem Master Branch zu ändern.
