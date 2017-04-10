@@ -142,3 +142,9 @@ Im entsprechenden Pfad zu git hinzufügen oder über "Upload Files" (Button rech
 ## Sonstiges
 
 Früher wurde das Blog auf GitHub selbst veröffentlicht. Wenn dann ein Fehler im Master war, ging die Seite nicht mehr. Heute funktioniert das von unserem Server aus. Wenn dem was nicht passt, liefert er weiterhin die alte Version aus. Es ist also kein Problem mehr, direkt etwas auf dem Master Branch zu ändern.
+
+
+## Anchor zum reinhüpfen
+z.B. 
+<a id="Update-Termine"></a>
+ist dann mittles https://okfn.de/blog/2017/03/OGP-zivilgesellschaftlichen-Ideen/#Update-Termine abrufbar an der Stelle, Hinweis Anchor paar Zeilen oberhalb einbauen, da sonst der Header übergeblendet wird.
