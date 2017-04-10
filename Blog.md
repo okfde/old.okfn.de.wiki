@@ -146,5 +146,5 @@ Früher wurde das Blog auf GitHub selbst veröffentlicht. Wenn dann ein Fehler i
 
 ## Anchor zum reinhüpfen
 z.B. 
-<a id="Update-Termine"></a>
+<pre><a id="Update-Termine"></a></pre>
 ist dann mittles https://okfn.de/blog/2017/03/OGP-zivilgesellschaftlichen-Ideen/#Update-Termine abrufbar an der Stelle, Hinweis Anchor paar Zeilen oberhalb einbauen, da sonst der Header übergeblendet wird.
