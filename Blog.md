@@ -110,7 +110,7 @@ Sagt Jekyll welches Layout verwendet wird. Muss immer angegeben werden und der W
 Sagt Jekyll dass diese Datei ein Blog-Posts ist. Muss immer angegeben werden und der Wert muss immer `post` sein.
 
 ### jobs
-Wird dies eingetrage, erscheint ein Link mit dem jeweilig hier angegebenen Titel auf https://okfn.de/jobs/ 
+Wird dies eingetragen, erscheint ein Link mit dem jeweilig hier angegebenen Titel auf https://okfn.de/jobs/ 
 
 ## Blogpost-Text
 
